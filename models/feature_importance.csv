@@ -1,0 +1,14 @@
+feature,importance
+merchant_idx,0.6729063
+loc_idx,0.5919426
+is_night,0.47804156
+dev_idx,0.2528636
+hour,0.22865249
+amount,0.0957682
+amount_vs_user_mean,0.071874194
+user_tx_amount_sum,0.06267084
+user_tx_amount_mean,0.05398215
+user_tx_count,0.035469536
+day_of_week,0.030108718
+amount_log,0.0189973
+is_weekend,0.0028710226
